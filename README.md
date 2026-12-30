@@ -35,3 +35,21 @@ Main Features
 Conclusion
 
 This project demonstrates the practical use of Java Collection Framework to organize and manage employee information efficiently.
+
+## How to Run the Project
+
+1. Install Java JDK.
+2. Open the project in any Java IDE.
+3. Compile the Java file.
+4. Run EmployeeManagementSystem.
+5. Select the required operation from the menu.
+
+## Collection Framework Used
+
+ArrayList is used to store employee records dynamically.
+
+## Operations
+- Add employee
+- Display employees
+- Search employee by ID
+- Delete employee
